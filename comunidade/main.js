@@ -51,7 +51,7 @@ document.addEventListener('DOMContentLoaded', () => {
             centeredSlides: true,
             slidesPerView: 'auto',
             loop: false, 
-            initialSlide: 1, 
+            initialSlide: 6,
             coverflowEffect: {
                 rotate: 25,
                 stretch: 0,
